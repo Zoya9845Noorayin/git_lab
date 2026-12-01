@@ -1,3 +1,4 @@
+<<<<<<< HEAD
  HEAD
 My name is zoya
 from DS
@@ -12,3 +13,6 @@ GCEM
 Work in Progress
 2ab34b0 (My name is zoieee
 32d032f (My name is zoieee)
+=======
+Work in progress
+>>>>>>> 44dbd72 (Save my changes)
